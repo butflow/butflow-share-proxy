@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    { "source": "/v/:id", "destination": "https://ramuzvkgylyuypusscea.supabase.co/functions/v1/share-product?type=video&id=:id" },
+    { "source": "/p/:id", "destination": "https://ramuzvkgylyuypusscea.supabase.co/functions/v1/share-product?type=post&id=:id" },
+    { "source": "/u/:handle", "destination": "https://ramuzvkgylyuypusscea.supabase.co/functions/v1/share-product?type=profile&id=:handle" },
+    { "source": "/s/:slug", "destination": "https://ramuzvkgylyuypusscea.supabase.co/functions/v1/share-product?type=store&id=:slug" },
+    { "source": "/l/:id", "destination": "https://ramuzvkgylyuypusscea.supabase.co/functions/v1/share-product?type=live&id=:id" }
+  ]
+}
